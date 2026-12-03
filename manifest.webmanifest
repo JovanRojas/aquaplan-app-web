@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "AQUAPLAN MX",
+  "short_name": "AQUAPLAN MX",
+  "description": "Compra químicos y equipo, revisa tus pedidos, facturas y tu alberca.",
+  "lang": "es-MX",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0081BA",
+  "icons": [
+    { "src": "/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
